@@ -1,0 +1,19 @@
+//- 站点更新日志（数据：source/_data/update.yml）
+.custom-page.update-page
+  .cp-update-head
+    h1 站点更新日志
+    p 记录博客每一次改动、新增功能与 bug 修复
+
+  .cp-update-timeline
+    if site.data.update && site.data.update.length
+      each item, idx in site.data.update
+        .cp-update-item(class=idx === 0 ? 'latest' : '')
+          .cp-update-card
+            .cp-update-date 📅 #{date(item.date, 'YYYY-MM-DD')}
+            if item.title
+              h3.cp-update-title= item.title
+            ul.cp-update-list
+              each log in item.log
+                li= typeof log === 'string' ? log : log.text
+    else
+      p 暂无更新日志，请在 source/_data/update.yml 添加内容

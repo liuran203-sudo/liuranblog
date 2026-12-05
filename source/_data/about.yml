@@ -1,75 +1,114 @@
-- class_name: 关于页
-  subtitle: 天行有常，人心无住
-  avatarImg: img/avatar.png
-  avatarSkills:
-    left:
-      - 🤖️ 数码科技爱好者
-      - 🔍 分享与热心帮助
-    right:
-      - 专修交互与设计 🤝
-      - 壮汉人狠话不多 💢
-  name: 流然
-  description: 是一名 学生、独立开发者
-  aboutsiteTips:
-    tips: 追求
-    title1: 源于
-    title2: 热爱而去 感受
-    word:
-      - 学习
-      - 生活
-      - 程序
-      - 体验
-  helloAbout: Hello    there! 
-  skillsTips:
-    tips: 技能
-    title: 开启创造力
-  careers:
-    tips: 生涯
-    title: 无限进步
-    list:
-      - desc: 苦逼高中生
-        color: "#357ef5"
+title: 流然
 
-    img: https://img02.anheyu.com/adminuploads/1/2022/09/26/6330e9bcc39cc.png
-  statistic:
-    link: /archives
-    text: 文章隧道
-    cover: https://img02.anheyu.com/adminuploads/1/2022/09/23/632d634f8376d.jpg
-  map:
-    title: 我现在住在
-    StrengthenTitle: 中国，郑州市
-    background: /img/map/map_light.jpg
-    backgroundDark: /img/map/map_dark.jpg
-  selfInfo:
-    selfInfoTips1: 生于
-    selfInfoContentYear: 2010
-    selfInfoTips2: 郑州一中
-    selfInfoContent2: 高中
-    selfInfoTips3: 现在职业
-    selfInfoContent3: 高二学生👨‍🎓
-  personalities:
-    author_name: 活动家
-    personality_type: ENFP-T
-    photo_url: https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/Vanilla-PMP_Carousel-Card_SGD-26_1280x720.jpg
-    personality_img: https://www.16personalities.com/static/images/personality-types/avatars/email/large/ENFP_male.png
-    name_url: https://www.16personalities.com/ch/esfj-%E4%BA%BA%E6%A0%BC
-  maxim:
-    maxim_tips: 座右铭
-    maxim_top: 天行有常，
-    maxim_bottom: 人心无住。
-  buff:
-    buff_tips: 现状
-    buff_top: 星屹工作室成员
-    buff_bottom: 参与StoneCraft-JE的维护与StoneAdventuer-JE的开发
-  game:
-    game_tips: 爱好游戏
-    game_title: Minecraft
-    game_uid: "UID: Liuran2024"
-    game_bg: "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/EXPLORE_PDPScreenshotRefresh2024_multipleBiomes_01.png"
-  comic:
-    comic_tips: 爱好小说
-    comic_title: 追书
-    comic_list:
+authorinfo:
+  image: /img/avatar.png
+  leftTags:
+    - 🤖️ 数码科技爱好者
+    - 🔍 分享与热心帮助
+  rightTags:
+    - 专修交互与设计 🤝
+    - 壮汉人狠话不多 💢
+
+contentinfo:
+  sup: 你好，我是
+  name: 流然
+  title: 是一名 学生、独立开发者
+  tip: 追求
+  slogan: 源于热爱而去 感受
+  mask:
+    - 学习
+    - 生活
+    - 程序
+    - 体验
+
+skills:
+  title: 技能
+  subtitle: 开启创造力
+  tags:
+    - title: Java
+      color: "#fff"
+      img: https://upload-bbs.miyoushe.com/upload/2025/07/29/125766904/26ba17ce013ecde9afc8b373e2fc0b9d_1804318147854602575.jpg
+    - title: Docker
+      color: "#57b6e6"
+      img: https://upload-bbs.miyoushe.com/upload/2025/07/29/125766904/544b2d982fd5c4ede6630b29d86f3cae_7350393908531420887.png
+    - title: Photoshop
+      color: "#4082c3"
+      img: https://upload-bbs.miyoushe.com/upload/2025/07/29/125766904/4ce1d081b9b37b06e3714bee95e58589_1613929877388832041.png
+    - title: Node
+      color: "#333"
+      img: https://npm.elemecdn.com/anzhiyu-blog@2.1.1/img/svg/node-logo.svg
+    - title: Webpack
+      color: "#2e3a41"
+      img: https://upload-bbs.miyoushe.com/upload/2025/07/29/125766904/32dc115fbfd1340f919f0234725c6fb4_4060605986539473613.png
+    - title: Pinia
+      color: "#fff"
+      img: https://npm.elemecdn.com/anzhiyu-blog@2.0.8/img/svg/pinia-logo.svg
+    - title: Python
+      color: "#fff"
+      img: https://upload-bbs.miyoushe.com/upload/2025/07/29/125766904/02c9c621414cc2ca41035d809a4154be_7912546659792951301.png
+    - title: Vite
+      color: "#937df7"
+      img: https://npm.elemecdn.com/anzhiyu-blog@2.0.8/img/svg/vite-logo.svg
+    - title: Flutter
+      color: "#4499e4"
+      img: https://upload-bbs.miyoushe.com/upload/2025/07/29/125766904/b5aa93e0b61d8c9784cf76d14886ea46_4590392178423108088.png
+    - title: Vue
+      color: "#b8f0ae"
+      img: https://upload-bbs.miyoushe.com/upload/2025/07/29/125766904/cf23526f451784ff137f161b8fe18d5a_692393069314581413.png
+    - title: CSS3
+      color: "#2c51db"
+      img: https://upload-bbs.miyoushe.com/upload/2025/08/02/125766904/948767d87de7c5733b5f59b036d28b4b_3573026798828830876.png
+    - title: JS
+      color: "#f7cb4f"
+      img: https://upload-bbs.miyoushe.com/upload/2025/07/29/125766904/06216e7fddb6704b57cb89be309443f9_7269407781142156006.png
+    - title: HTML
+      color: "#e9572b"
+      img: https://upload-bbs.miyoushe.com/upload/2025/08/02/125766904/f774c401c8bc2707e1df1323bdc9e423_1926035231499717029.png
+    - title: Git
+      color: "#df5b40"
+      img: https://upload-bbs.miyoushe.com/upload/2025/07/29/125766904/fcc0dbbfe206b4436097a8362d64b558_6981541002497327189.webp
+    - title: Minecraft
+      color: "#323232"
+      img: https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/logos/Global-Header_MCCB-Logo_300x51.svg
+    - title: Apifox
+      color: "#e65164"
+      img: https://upload-bbs.miyoushe.com/upload/2025/08/02/125766904/b61bc7287d7f7f89bd30079c7f04360e_2465770520170903938.png
+
+personalities:
+  tips: 性格
+  title: 活动家
+  type: ENFP-T
+  color: "#357ef5"
+  image: https://www.16personalities.com/static/images/personality-types/avatars/email/large/ENFP_male.png
+  myphoto: /img/about/myphoto.jpg
+  linkText: 16personalities
+  typeLink: https://www.16personalities.com/ch/enfp-人格
+  typeName: ENFP-T
+
+motto:
+  title: 座右铭
+  prefix: 天行有常，
+  content: 人心无住。
+
+expertise:
+  title: 现状
+  prefix: 星屹工作室成员
+  specialist: ""
+  content: 参与 StoneCraft-JE 的维护与 StoneAdventure-JE 的开发
+  level: ""
+
+game:
+  - title: 爱好游戏
+    subtitle: Minecraft
+    tips_left: "UID: Liuran2024"
+    img: /img/about/game.jpg
+    box_shadow: "0 8px 12px -3px rgba(66, 90, 239, 0.2)"
+
+likes:
+  - type: comic
+    tips: 爱好小说
+    title: 追书
+    list:
       - name: 遮天
         href: https://www.qidian.com/book/1735921/
         cover: https://bookcover.yuewen.com/qdbimg/349573/1735921/600.webp
@@ -83,25 +122,22 @@
         href: https://www.qidian.com/bqd/clhvbpos/
         cover: https://bookcover.yuewen.com/qdbimg/349573/1012584111/180.webp
       - name: 庆余年
-        href: "https://www.qidian.com/bqd/clnjsktuos/"
-        cover: "https://bookcover.yuewen.com/qdbimg/349573/114559/180.webp"
+        href: https://www.qidian.com/bqd/clnjsktuos/
+        cover: https://bookcover.yuewen.com/qdbimg/349573/114559/180.webp
 
-  like:
-    like_tips: 关注偏好
-    like_title: 数码科技
-    like_bg: https://bu.dusays.com/2022/12/06/638f5f05ce1f7.jpg
-    like_bottom: 手机、电脑软硬件
-  music:
-    music_tips: 其余爱好
-    music_title: 唱、跳、rap、篮球，music
-    music_bg: https://ts1.tc.mm.bing.net/th/id/R-C.891881ca357bfdb6ce7830f5e2222713?rik=kP%2f7e58ECQFWig&riu=http%3a%2f%2fi0.hdslb.com%2fbfs%2farchive%2f582e5586b7f2a06b2cf8de50e855250cfdfb8c9b.jpg&ehk=3bvQK80g%2bs5f1q0hCqYWlmdlYdQUwa4B8%2bKTjmFv3%2bs%3d&risl=&pid=ImgRaw&r=0
-    music_link: /music
-  reward_list:
-    - name: zsmk
-      amount: 114514
-      datatime: 9178-12-13
-      suffix: ￥
-    - name: 孙笑川
-      amount: 917813.114514
-      datatime: 9178-12-13
-      suffix: ￥
+tj:
+  img: /img/about/tj.jpg
+  desc: 文章隧道
+  button: true
+  button_link: /archives
+  button_text: 文章隧道
+
+oneself:
+  map:
+    light: /img/map/map_light.jpg
+    dark: /img/map/map_dark.jpg
+  location: 中国，郑州市
+  birthYear: 2010
+  university: 郑州一中
+  major: 高中
+  occupation: 高二学生👨‍🎓

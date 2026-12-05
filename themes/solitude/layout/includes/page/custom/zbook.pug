@@ -1,0 +1,53 @@
+//- 书单页面（数据：source/_data/zbook.yml）
+- var genres = []
+each book in site.data.zbook || []
+  if book.genre && genres.indexOf(book.genre) === -1
+    - genres.push(book.genre)
+
+.custom-page.zbook-page
+  .cp-header
+    h1= page.title || '我的书单'
+    if page.quote
+      p= page.quote
+
+  .cp-filter
+    .cp-filter-item.active(data-genre="all") 全部题材
+    each g in genres
+      .cp-filter-item(data-genre=g)= g
+
+  .cp-book-grid
+    each book in site.data.zbook || []
+      a.cp-book-card(href=book.href, target="_blank", rel="noopener noreferrer", data-genre=book.genre)
+        img(src=book.cover, alt=book.name, loading="lazy")
+        .cp-book-info
+          h3= book.name
+          if book.author
+            .cp-book-author 作者：#{book.author}
+          .cp-book-tags
+            span.tag-main= book.genre
+            if book.subgenre
+              span= book.subgenre
+            if book.status
+              span= book.status
+          if book.desc
+            p= book.desc
+
+  script.
+    (function () {
+      if (window.__zbookBound) return;
+      window.__zbookBound = true;
+      document.addEventListener('click', function (e) {
+        var tab = e.target.closest('.cp-filter-item');
+        if (!tab) return;
+        var page = tab.closest('.zbook-page');
+        if (!page) return;
+        var genre = tab.getAttribute('data-genre');
+        page.querySelectorAll('.cp-filter-item').forEach(function (t) {
+          t.classList.toggle('active', t === tab);
+        });
+        page.querySelectorAll('.cp-book-card').forEach(function (card) {
+          var match = genre === 'all' || card.getAttribute('data-genre') === genre;
+          card.style.display = match ? '' : 'none';
+        });
+      });
+    })();

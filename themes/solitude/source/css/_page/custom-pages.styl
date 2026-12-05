@@ -1,0 +1,562 @@
+// ===========================================
+// 自定义页面（相册 / 书单 / 日志 / CPU / 协议）
+// 从 anzhiyu 迁移，使用 solitude 变量
+// ===========================================
+
+// 关于页：主题默认容器为收缩宽度，这里修正为整宽
+#about-page
+  width 100%
+
+  .author-page-content
+    width 100%
+
+.custom-page
+  max-width 1300px
+  margin 0 auto
+  padding 40px 24px 80px
+
+  +maxWidth768()
+    padding 24px 12px 60px
+
+  .cp-header
+    margin-bottom 28px
+
+    h1
+      font-size 2rem
+      font-weight 700
+      color var(--efu-fontcolor)
+      margin 0
+      padding-bottom 16px
+      border-bottom 1px solid var(--efu-card-border)
+
+      +maxWidth768()
+        font-size 1.5rem
+
+    p
+      margin 12px 0 0
+      font-size 15px
+      color var(--efu-secondtext)
+      line-height 1.7
+
+  .cp-back
+    display inline-flex
+    align-items center
+    gap 6px
+    font-size 14px
+    color var(--efu-secondtext)
+    text-decoration none
+    margin-bottom 18px
+    padding 6px 12px
+    border-radius 8px
+    background var(--efu-card-bg)
+    border 1px solid var(--efu-card-border)
+    transition .3s
+
+    &:hover
+      color var(--efu-theme)
+      border-color var(--efu-theme)
+      transform translateX(-2px)
+
+  // ---------- 相册首页 ----------
+  .cp-album-grid
+    display grid
+    grid-template-columns repeat(auto-fill, minmax(320px, 1fr))
+    gap 20px
+
+    +maxWidth768()
+      grid-template-columns 1fr
+
+  .cp-album-card
+    position relative
+    display block
+    border-radius 16px
+    overflow hidden
+    background var(--efu-card-bg)
+    border 1px solid var(--efu-card-border)
+    text-decoration none
+    transition .3s
+
+    &:hover
+      transform translateY(-4px)
+      border-color var(--efu-theme)
+
+      .cp-album-cover
+        transform scale(1.05)
+
+  .cp-album-cover
+    width 100%
+    height 220px
+    background-size cover
+    background-position center
+    transition .5s
+
+  .cp-album-info
+    padding 16px 18px 20px
+
+    h3
+      margin 0 0 8px
+      font-size 1.1rem
+      color var(--efu-fontcolor)
+
+    p
+      margin 0
+      font-size 13px
+      line-height 1.7
+      color var(--efu-secondtext)
+
+  // ---------- 相册详情 ----------
+  .cp-timeline
+    position relative
+    padding-left 26px
+
+    &::before
+      content ""
+      position absolute
+      left 7px
+      top 8px
+      bottom 8px
+      width 2px
+      background var(--efu-card-border)
+
+  .cp-timeline-item
+    position relative
+    padding-bottom 24px
+
+    &::before
+      content ""
+      position absolute
+      left -24px
+      top 10px
+      width 12px
+      height 12px
+      border-radius 50%
+      background var(--efu-card-bg)
+      border 3px solid var(--efu-theme)
+
+  .cp-timeline-card
+    background var(--efu-card-bg)
+    border 1px solid var(--efu-card-border)
+    border-radius 12px
+    padding 18px 20px
+
+  .cp-text
+    margin 0 0 10px
+    font-size 15px
+    line-height 1.8
+    color var(--efu-fontcolor)
+    white-space pre-wrap
+
+  .cp-meta
+    display flex
+    flex-wrap wrap
+    gap 14px
+    font-size 13px
+    color var(--efu-secondtext)
+    margin-top 8px
+
+    a
+      color var(--efu-theme)
+
+  .cp-photo-grid
+    display grid
+    grid-template-columns repeat(auto-fill, minmax(180px, 1fr))
+    gap 10px
+    margin-top 10px
+
+  .cp-photo
+    display block
+    aspect-ratio 4 / 3
+    overflow hidden
+    border-radius 10px
+    background var(--efu-secondbg)
+
+    img
+      width 100%
+      height 100%
+      object-fit cover
+      transition .4s
+
+      &:hover
+        transform scale(1.05)
+
+  .cp-photo-waterfall
+    column-count 4
+    column-gap 12px
+
+    +maxWidth1200()
+      column-count 3
+
+    +maxWidth768()
+      column-count 2
+
+  .cp-photo-card
+    position relative
+    display block
+    break-inside avoid
+    margin-bottom 12px
+    border-radius 10px
+    overflow hidden
+    background var(--efu-card-bg)
+
+    img
+      width 100%
+      display block
+
+    .cp-photo-caption
+      display block
+      padding 8px 10px
+      font-size 12px
+      line-height 1.6
+      color var(--efu-secondtext)
+
+  // ---------- 书单 ----------
+  .cp-filter
+    display flex
+    flex-wrap wrap
+    gap 10px
+    margin-bottom 22px
+
+  .cp-filter-item
+    padding 5px 14px
+    border-radius 8px
+    cursor pointer
+    font-size 14px
+    background var(--efu-card-bg)
+    border 1px solid var(--efu-card-border)
+    color var(--efu-fontcolor)
+    transition .3s
+
+    &.active
+      background var(--efu-theme)
+      border-color var(--efu-theme)
+      color #fff
+
+  .cp-book-grid
+    display grid
+    grid-template-columns repeat(auto-fill, minmax(170px, 1fr))
+    gap 20px
+
+    +maxWidth768()
+      grid-template-columns repeat(auto-fill, minmax(140px, 1fr))
+      gap 14px
+
+  .cp-book-card
+    background var(--efu-card-bg)
+    border 1px solid var(--efu-card-border)
+    border-radius 12px
+    overflow hidden
+    transition .3s
+    text-decoration none
+    display block
+
+    &:hover
+      transform translateY(-5px)
+      border-color var(--efu-theme)
+
+    img
+      width 100%
+      aspect-ratio 3 / 4
+      object-fit cover
+      display block
+
+  .cp-book-info
+    padding 12px
+
+    h3
+      margin 0 0 4px
+      font-size 15px
+      color var(--efu-fontcolor)
+      overflow hidden
+      text-overflow ellipsis
+      white-space nowrap
+
+    .cp-book-author
+      font-size 12px
+      color var(--efu-secondtext)
+      margin-bottom 6px
+
+    .cp-book-tags
+      display flex
+      flex-wrap wrap
+      gap 6px
+      margin-bottom 8px
+
+      span
+        font-size 12px
+        padding 2px 7px
+        border-radius 6px
+        background var(--efu-secondbg)
+        color var(--efu-secondtext)
+
+        &.tag-main
+          background var(--efu-theme)
+          color #fff
+
+    p
+      margin 0
+      font-size 12px
+      line-height 1.6
+      color var(--efu-secondtext)
+      display -webkit-box
+      -webkit-line-clamp 2
+      -webkit-box-orient vertical
+      overflow hidden
+
+  // ---------- 更新日志 ----------
+  .cp-update-head
+    margin-bottom 28px
+
+    h1
+      font-size 2rem
+      font-weight 700
+      color var(--efu-fontcolor)
+      margin 0
+      padding-bottom 16px
+      border-bottom 1px solid var(--efu-card-border)
+
+    p
+      margin 12px 0 0
+      font-size 15px
+      color var(--efu-secondtext)
+
+  .cp-update-timeline
+    position relative
+    padding-left 30px
+
+    &::before
+      content ""
+      position absolute
+      left 9px
+      top 22px
+      bottom 22px
+      width 2px
+      background var(--efu-card-border)
+
+  .cp-update-item
+    position relative
+    padding-bottom 26px
+
+    &:last-child
+      padding-bottom 0
+
+    &::before
+      content ""
+      position absolute
+      left -27px
+      top 22px
+      width 14px
+      height 14px
+      border-radius 50%
+      background var(--efu-card-bg)
+      border 3px solid var(--efu-card-border)
+
+    &.latest::before
+      background var(--efu-theme)
+      border-color var(--efu-theme)
+
+  .cp-update-card
+    background var(--efu-card-bg)
+    border 1px solid var(--efu-card-border)
+    border-radius 12px
+    padding 20px 24px
+    transition .3s
+
+    &:hover
+      border-color var(--efu-theme)
+      transform translateX(4px)
+
+  .cp-update-date
+    font-size 13px
+    color var(--efu-secondtext)
+    margin-bottom 6px
+
+  .cp-update-title
+    font-size 17px
+    font-weight 700
+    color var(--efu-fontcolor)
+    margin 0 0 10px
+
+  .cp-update-list
+    margin 0
+    padding-left 1.2em
+
+    li
+      font-size 14px
+      line-height 1.8
+      color var(--efu-fontcolor)
+
+      &::marker
+        color var(--efu-theme)
+
+  // ---------- CPU ----------
+  .cp-cpu-cards
+    display flex
+    flex-wrap wrap
+    justify-content center
+    gap 24px
+    margin-top 40px
+
+  .cp-cpu-card
+    flex 0 1 320px
+    display flex
+    flex-direction column
+    align-items center
+    text-align center
+    padding 40px 28px
+    border-radius 16px
+    background var(--efu-card-bg)
+    border 1px solid var(--efu-card-border)
+    text-decoration none
+    transition .3s
+
+    &:hover
+      transform translateY(-6px)
+      border-color var(--efu-theme)
+
+      .cp-cpu-icon
+        background var(--efu-theme)
+        color #fff
+
+    .cp-cpu-icon
+      width 64px
+      height 64px
+      display flex
+      align-items center
+      justify-content center
+      border-radius 50%
+      background rgba(66, 90, 239, .12)
+      color var(--efu-theme)
+      font-size 1.6rem
+      margin-bottom 20px
+      transition .3s
+
+    h3
+      margin 0 0 10px
+      font-size 1.25rem
+      color var(--efu-fontcolor)
+
+    p
+      margin 0
+      font-size 14px
+      line-height 1.7
+      color var(--efu-secondtext)
+
+  .cp-brand
+    margin-bottom 36px
+
+  .cp-brand-title
+    display flex
+    align-items center
+    gap 10px
+    font-size 1.15rem
+    font-weight 700
+    color var(--efu-fontcolor)
+    margin-bottom 16px
+    padding-left 12px
+    border-left 4px solid var(--efu-theme)
+
+    i
+      color var(--efu-theme)
+
+  .cp-chip-grid
+    display grid
+    grid-template-columns repeat(auto-fill, minmax(260px, 1fr))
+    gap 16px
+
+    +maxWidth768()
+      grid-template-columns 1fr
+
+  .cp-chip-card
+    background var(--efu-card-bg)
+    border 1px solid var(--efu-card-border)
+    border-radius 12px
+    padding 18px 20px
+    transition .3s
+
+    &:hover
+      transform translateY(-4px)
+      border-color var(--efu-theme)
+
+    h3
+      margin 0 0 12px
+      font-size 1.05rem
+      color var(--efu-fontcolor)
+
+  .cp-spec
+    display flex
+    justify-content space-between
+    gap 12px
+    font-size 13px
+    line-height 1.8
+
+    .label
+      color var(--efu-secondtext)
+      white-space nowrap
+
+    .value
+      color var(--efu-fontcolor)
+      font-weight 500
+      text-align right
+
+  .cp-score
+    display flex
+    align-items center
+    justify-content space-between
+    font-size 13px
+    padding 8px 12px
+    border-radius 8px
+    background var(--efu-secondbg)
+    color var(--efu-secondtext)
+    margin-top 12px
+
+    strong
+      color var(--efu-theme)
+      font-size 15px
+
+  .cp-chip-desc
+    margin 10px 0 0
+    font-size 12px
+    line-height 1.6
+    color var(--efu-secondtext)
+
+  // ---------- 协议文档 ----------
+  .cp-doc
+    font-size 15px
+    line-height 1.9
+    color var(--efu-fontcolor)
+
+    h2
+      font-size 1.3rem
+      margin 2rem 0 .8rem
+      padding-bottom 8px
+      border-bottom 1px solid var(--efu-card-border)
+      color var(--efu-fontcolor)
+
+    h3
+      font-size 1.05rem
+      margin 1.4rem 0 .6rem
+      color var(--efu-fontcolor)
+
+    p
+      margin .6rem 0
+
+    ul
+      padding-left 1.4em
+      margin .6rem 0
+
+      li
+        margin .3rem 0
+
+    table
+      width 100%
+      border-collapse collapse
+      margin 1rem 0
+      font-size 14px
+
+      th, td
+        border 1px solid var(--efu-card-border)
+        padding 8px 12px
+        text-align left
+
+      th
+        background var(--efu-secondbg)

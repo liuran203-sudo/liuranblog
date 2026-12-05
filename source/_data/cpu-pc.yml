@@ -3,7 +3,7 @@ description: 桌面端 CPU，Intel / AMD 处理器规格汇总
 
 brands:
   - name: Intel
-    icon: fa-brands fa-intel
+    icon: fab fa-intel
     chips:
       - name: i9-14900K
         socket: LGA 1700
@@ -25,7 +25,7 @@ brands:
         desc: 性价比高，多核性能提升明显
 
   - name: AMD
-    icon: fa-brands fa-amd
+    icon: fab fa-amd
     chips:
       - name: Ryzen 9 7950X
         socket: AM5

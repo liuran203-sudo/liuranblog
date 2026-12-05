@@ -1,0 +1,425 @@
+site:
+  name:
+    class: text
+    custom: 流然博客
+  icon: /img/favicon.ico
+nav:
+  group:
+    网页:
+      博客: https://hexo.liuranblog.top/ || /img/favicon.ico
+    项目:
+      图床: https://img.liuranblog.top/ || /img/algolia.svg
+  menu:
+    文章:
+      分类: /categories/ || fas fa-shapes
+      标签: /tags/ || fas fa-tags
+    友链:
+      友人帐: /link/ || fas fa-link
+    我的:
+      书单: /zbook/ || fas fa-book
+      日志: /update/ || fas fa-clock-rotate-left
+      相册集: /album/ || fas fa-images
+    数码:
+      CPU: /cpu/ || fas fa-microchip
+      手机: /cpu/mc/ || fas fa-mobile-screen-button
+    关于:
+      关于本人: /about/ || fas fa-paper-plane
+      闲言碎语: /essay/ || fas fa-lightbulb
+      我的装备: /equipment/ || fas fa-dice-d20
+  right:
+    random: true
+    custom:
+      - name: 开往
+        url: https://www.travellings.cn/go.html
+        icon: fas fa-train
+hometop:
+  enable: true
+  recommendList:
+    - order: 1
+      sup: 置顶
+      title: 关于本站
+      url: /about/
+      img: /img/default_cover.jpg
+      color: none
+    - order: 2
+      sup: 归档
+      title: 全部文章
+      url: /archives/
+      img: /img/default_cover.jpg
+      color: none
+aside:
+  home:
+    noSticky: about
+    Sticky: allInfo
+  post:
+    noSticky: about
+    Sticky: newestPost
+  page:
+    noSticky: about
+    Sticky: newestPost,allInfo
+  position: 1
+  my_card:
+    author:
+      img: /img/avatar.png
+      sticker: null
+    description: 学生 / 独立开发者
+    content: 欢迎来看我的博客鸭~
+    state:
+      morning: 早上好鸭👋, 祝你一天好心情！
+      noon: 午安👋, 宝贝
+      afternoon: 🌈充实的一天辛苦啦！
+      night: 晚上好👋, 在属于自己的时间好好放松😌~
+      goodnight: 晚安😴
+    witty_words:
+      - 天行有常，人心无住
+    information:
+      Github: https://github.com/liuran203-sudo || fab fa-github
+  toc:
+    post: true
+    page: true
+    vague: true
+  tags:
+    enable: true
+    limit: 40
+    highlight_list:
+      - Hexo
+      - 前端
+  siteinfo:
+    postcount: true
+    wordcount: true
+    pv: true
+    uv: true
+    updatetime: true
+    runtimeenable: true
+    runtime: '2023-04-01 00:00:00'
+page:
+  error: true
+  tags: true
+  categories: true
+  archives: 0
+  links:
+    async_threshold: 200
+  default:
+    cover:
+      - /img/default_cover.jpg
+post:
+  default:
+    cover:
+      - /img/default_cover.jpg
+    locate: 河南
+    copyright:
+      enable: true
+      author: /img/avatar.png
+      license: CC BY-NC-SA 4.0
+      licenurl: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  ai:
+    enable: false
+    modelName: AnZhiYu
+  meta:
+    date: true
+    updated: true
+    locate: true
+    wordcount: true
+    readtime: false
+    pv: false
+    comment: false
+  award:
+    enable: false
+    appreciators: /about/
+    title: null
+    desc: null
+    list: []
+  share:
+    enable: true
+    list:
+      - qq
+      - weibo
+      - qrcode
+      - link
+  rss: null
+  covercolor:
+    enable: false
+    mode: local
+    api: https://api.qjqq.cn/api/Imgcolor?img=
+    time: 43200000
+  footer:
+    enable: false
+    desc: null
+    button:
+      enable: true
+      name: ''
+      url: /about/
+theme_color:
+  dark: '#f2b94b'
+  light: '#425AEF'
+  nav_hover_text:
+    dark: '#1b1c20'
+    light: '#ffffff'
+display_mode:
+  type: auto
+  universe: true
+font:
+  font-size: 16px
+  code-font-size: 16px
+  font-family: PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif
+  code-font-family: consolas, Menlo, monospace
+lure:
+  enable: false
+  jump: 404 Not Found
+  back: w(ﾟДﾟ)w 不要走！再看看嘛！
+expire:
+  enable: true
+  time: 365
+  position: top
+  text_prev: 本文已于
+  text_next: 天前过期，如果内容不符，请联系站长更新。
+index_post_list:
+  direction: column
+  column: 2
+  cover: both
+related_post:
+  enable: true
+  limit: 6
+  date_type: created
+right_menu:
+  enable: true
+  commentBarrage: false
+  ctrlOriginalMenu: false
+  translate: true
+  custom_list:
+    - name: 随机文章
+      click: Solitude.randomPost()
+      id: menu-randomPost
+      icon: fas fa-tower-broadcast
+    - name: 全部分类
+      click: pjax.loadUrl('/categories/')
+      icon: fas fa-clone
+    - name: 全部标签
+      click: pjax.loadUrl('/tags/')
+      icon: fas fa-tags
+copy:
+  enable: true
+  copyright:
+    enable: false
+    limit: 50
+mermaid: false
+chart: false
+typeit: false
+console:
+  enable: true
+  recentComment:
+    enable: false
+    storage: 0.2
+  card:
+    tags: true
+    archive: month
+translate:
+  enable: true
+  defaultEncoding: 2
+  translateDelay: 0
+rightside:
+  enable: true
+  hide:
+    enable: false
+    translate: false
+    mode: false
+    aside: false
+footer:
+  information:
+    author: /img/avatar.png
+    left:
+      Github: https://github.com/liuran203-sudo || fab fa-github
+    right:
+      Mail: mailto:liuran203@gmail.com || fas fa-envelope
+  group:
+    导航:
+      归档: /archives/
+      分类: /categories/
+      标签: /tags/
+    页面:
+      相册集: /album/
+      书单: /zbook/
+      日志: /update/
+      即刻短文: /essay/
+    协议:
+      Cookies: /cookies/
+      隐私政策: /privacy/
+      版权协议: /copyright/
+  randomlink: false
+  beian:
+    - name: 豫ICP备2025825917号-1
+      url: https://beian.miit.gov.cn/
+  links: []
+errorpage:
+  img: /img/404.avif
+  text: 页面走丢了
+  recommendList: true
+meting_api: https://meting.qjqq.cn/?server=:server&type=:type&id=:id&auth=:auth&r=:r
+capsule:
+  enable: false
+  id: 5144842535
+  server: netease
+  type: playlist
+  volume: 0.8
+keyboard:
+  enable: false
+  list: []
+lazyload:
+  enable: true
+  field: site
+  placeholder: ''
+  errorimg: /img/error_load.avif
+loading:
+  fullpage: false
+  favicon: /img/avatar.png
+  pace: true
+highlight:
+  enable: true
+  limit: 330
+  copy: true
+  expand: true
+  theme: mac
+  color: default
+lightbox: true
+fancybox: true
+mediumZoom: false
+memorial:
+  enable: false
+  date: []
+OpenGraph:
+  enable: true
+  options: {}
+wordcount: true
+katex:
+  enable: false
+  per_page: false
+  copytex: false
+verify_site:
+  - name: google-site-verification
+    content: 68Fcj2t9AkuRPCe1FsUl-Df0-5gfZjoeyDsn2N0h-aU
+  - name: baidu-site-verification
+    content: codeva-8Fe9jELqV0
+  - name: msvalidate.01
+    content: 970ED2B4B8CC316CE18FB572B1F095B3
+css_prefix: true
+extends:
+  head: []
+  body:
+    - <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+    - <script src="https://cdn.jsdelivr.net/npm/pangu@4.0.7/dist/browser/pangu.min.js"></script>
+    - <script>document.addEventListener('DOMContentLoaded',function(){if(window.pangu)document.body&&pangu.spacingElementById('body-wrap')});</script>
+    - >-
+      <script>var _hmt=_hmt||[];(function(){var hm=document.createElement('script');hm.src='https://hm.baidu.com/hm.js?18a34d405cfc2715605cfe781e93518f';var
+      s=document.getElementsByTagName('script')[0];s.parentNode.insertBefore(hm,s)})();</script>
+pwa:
+  enable: false
+  manifest: /manifest.json
+  theme_color: '#006a73'
+  mask_icon: /img/pwa/favicon.png
+  apple_touch_icon: /img/pwa/favicon.png
+  bookmark_icon: /img/pwa/favicon.png
+  favicon_32_32: /img/pwa/favicon_32.png
+  favicon_16_16: /img/pwa/favicon_16.png
+comment:
+  use: null
+  commentBarrage: false
+  lazyload: false
+  count: false
+  sidebar: false
+  pv: false
+  avatar: https://gravatar.com/avatar
+  hot_tip:
+    enable: false
+    count: 3
+  newest_comment:
+    enable: false
+    storage: 0.5
+    limit: 5
+twikoo:
+  envId: null
+  region: null
+  style: true
+  accessToken: null
+  option: null
+waline:
+  envId: null
+  pageview: false
+  option: null
+valine:
+  appId: null
+  appKey: null
+  serverURLs: null
+  avatar: null
+  visitor: false
+  style: true
+  option: null
+artalk:
+  server: null
+  site: null
+  option: null
+giscus:
+  repo: null
+  repo_id: null
+  category_id: null
+  theme:
+    light: light
+    dark: dark
+  option: null
+search:
+  enable: false
+  type: local
+  tags: []
+  algolia: null
+  local:
+    preload: false
+    CDN: null
+  docsearch:
+    appId: null
+    apiKey: null
+    indexName: null
+    option: null
+music:
+  enable: false
+  id: 5144842535
+  server: netease
+  type: playlist
+  volume: 0.8
+  mutex: true
+  order: list
+envelope:
+  enable: false
+  line: 10
+  speed: 20
+  hover: true
+  loop: true
+  page: /message/
+brevity:
+  enable: true
+  home_mini: false
+  music: false
+  page: /essay/
+  style: 1
+  strip: 30
+recent_comments:
+  enable: false
+  limit: 50
+  cache: 0.2
+  page: /recentcomments/
+busuanzi: true
+busuanzi_use: 0
+google_adsense:
+  enable: false
+  auto_ads: false
+  enable_page_level_ads: true
+  aside_card: true
+  post_card: true
+  post_content: true
+  js: https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js
+  client: null
+  slot: null
+CDN:
+  internal: local
+  third_party: custom
+  version: true
+  custom_format: https://cdn.jsdelivr.net/npm/${name}@${version}/${min_file}
+  options: {}

@@ -1,0 +1,14 @@
+//- CPU 资料库首页（数据：source/_data/cpu.yml）
+- var cpuData = site.data.cpu || {}
+.custom-page.cpu-home-page
+  .cp-header
+    h1= page.title || 'CPU 资料库'
+    p= page.description || cpuData.description || '整理手机与桌面处理器参数信息'
+
+  .cp-cpu-cards
+    each item in cpuData.categories || []
+      a.cp-cpu-card(href=url_for(item.href))
+        .cp-cpu-icon
+          i(class=item.icon || 'fas fa-microchip')
+        h3= item.name
+        p= item.desc

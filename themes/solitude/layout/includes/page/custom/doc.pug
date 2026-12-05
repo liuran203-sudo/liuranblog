@@ -1,0 +1,47 @@
+//- 协议类页面（cookies / copyright / privacy，数据取 site.data[page.type]）
+- var doc = site.data[page.type] || {}
+- var docTitle = page.title || (doc.sections && doc.sections.length ? doc.sections[0].title : page.type)
+.custom-page.doc-page
+  .cp-header
+    h1= docTitle
+    if doc.updated
+      p 最近更新日期：#{doc.updated}
+
+  .cp-doc
+    if doc.sections
+      each sec in doc.sections
+        h2= sec.title
+        if sec.content
+          != markdown(sec.content)
+        if sec.paragraphs
+          each p in sec.paragraphs
+            != markdown(p)
+        if sec.subsections
+          each sub in sec.subsections
+            h3= sub.title
+            if sub.content
+              != markdown(sub.content)
+            if sub.paragraphs
+              each p in sub.paragraphs
+                p!= markdown(p)
+            if sub.list
+              ul
+                each item in sub.list
+                  li!= markdown(item)
+        if sec.list && !sec.subsections
+          ul
+            each item in sec.list
+              li!= markdown(item)
+        if sec.table
+          table
+            thead
+              tr
+                each th in sec.table.headers
+                  th= th
+            tbody
+              each row in sec.table.rows
+                tr
+                  each cell in row
+                    td!= markdown(cell)
+    else
+      p 暂无内容，请在 source/_data/#{page.type}.yml 添加内容

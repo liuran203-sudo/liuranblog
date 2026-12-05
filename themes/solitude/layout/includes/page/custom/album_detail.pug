@@ -1,0 +1,50 @@
+//- 相册详情（数据：source/_data/album.yml，按当前路径匹配）
+- var current = null
+each i in site.data.album
+  if is_current(i.path_name)
+    - current = i
+
+if current
+  .custom-page.album-detail
+    a.cp-back(href=url_for('/album/'))
+      i.solitude.fas.fa-arrow-left
+      span 返回相册集
+
+    .cp-header
+      h1= current.class_name
+      p= current.description
+
+    if current.type == 1
+      .cp-timeline
+        each item in current.album_list
+          .cp-timeline-item
+            .cp-timeline-card
+              if item.content
+                p.cp-text= item.content
+              if item.image
+                .cp-photo-grid
+                  each img in item.image
+                    a.cp-photo(href=url_for(img), data-fancybox="gallery", data-caption=item.content || '')
+                      img(src=url_for(img), alt=item.content || '相册图片', loading="lazy")
+              .cp-meta
+                span= date(item.date, 'YYYY-MM-DD')
+                if item.address
+                  span= item.address
+                if item.from
+                  span= item.from
+                if item.link
+                  a(href=url_for(item.link), target="_blank", rel="noopener noreferrer") 链接
+    else
+      .cp-photo-waterfall
+        each item in current.album_list
+          if item.image
+            each img in item.image
+              a.cp-photo-card(href=url_for(img), data-fancybox="gallery", data-caption=item.content || '')
+                img(src=url_for(img), alt=item.content || '相册图片', loading="lazy")
+                if item.content
+                  span.cp-photo-caption= item.content
+else
+  .custom-page
+    .cp-header
+      h1= page.title || '相册'
+      p 没有找到对应相册，请检查 source/_data/album.yml 中的 path_name 配置。

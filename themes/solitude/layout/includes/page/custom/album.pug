@@ -1,0 +1,13 @@
+//- 相册集首页（数据：source/_data/album.yml）
+.custom-page.album-index
+  .cp-header
+    h1= page.title || '相册集'
+    p 每一张照片都是一次美好的记忆。
+
+  .cp-album-grid
+    each i in site.data.album
+      a.cp-album-card(href=url_for(i.path_name))
+        .cp-album-cover(style=`background-image: url(${i.cover})`)
+        .cp-album-info
+          h3= i.class_name
+          p= i.description

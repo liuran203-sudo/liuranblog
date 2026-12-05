@@ -3,7 +3,7 @@ description: 移动端 SoC，手机芯片参数、制程、跑分、发布时间
 
 brands:
   - name: 高通骁龙
-    icon: fa-solid fa-microchip
+    icon: fas fa-microchip
     chips:
       - name: 骁龙 8Elite Extreme Gen6
         process: 2nm
@@ -631,7 +631,7 @@ brands:
         desc: 上古产物
 
   - name: 联发科天玑
-    icon: fa-solid fa-microchip
+    icon: fas fa-microchip
     chips:
       - name: 天玑 9600 Pro
         process: 2nm
@@ -1050,7 +1050,7 @@ brands:
         desc: " "
 
   - name: 苹果 A 系列
-    icon: fa-solid fa-microchip
+    icon: fas fa-microchip
     chips:
       - name: A20 Pro
         process: 2nm
@@ -1260,7 +1260,7 @@ brands:
         release: 2007-06
 
   - name: 小米
-    icon: fa-solid fa-microchip
+    icon: fas fa-microchip
     chips:
       - name: 玄戒 O3
         process: 3nm

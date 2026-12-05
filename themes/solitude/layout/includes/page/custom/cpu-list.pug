@@ -1,0 +1,63 @@
+//- CPU 列表页（type: cpu-mc / cpu-pc，数据取 site.data[page.type]）
+- var cpuData = site.data[page.type] || {}
+.custom-page.cpu-list-page
+  a.cp-back(href=url_for('/cpu/'))
+    i.solitude.fas.fa-arrow-left
+    span 返回 CPU 资料库
+
+  .cp-header
+    h1= cpuData.title || page.title
+    p= cpuData.description || page.description
+
+  if cpuData.brands
+    each brand in cpuData.brands
+      .cp-brand
+        .cp-brand-title
+          if brand.icon
+            i(class=brand.icon)
+          span= brand.name
+        .cp-chip-grid
+          each chip in brand.chips
+            .cp-chip-card
+              h3= chip.name
+              if chip.process
+                .cp-spec
+                  span.label 制程
+                  span.value= chip.process
+              if chip.socket
+                .cp-spec
+                  span.label 接口
+                  span.value= chip.socket
+              if chip.cores
+                .cp-spec
+                  span.label 核心
+                  span.value= chip.cores
+              if chip.threads
+                .cp-spec
+                  span.label 线程
+                  span.value= chip.threads
+              if chip.freq
+                .cp-spec
+                  span.label 频率
+                  span.value= chip.freq
+              if chip.gpu
+                .cp-spec
+                  span.label GPU
+                  span.value= chip.gpu
+              if chip.tdp
+                .cp-spec
+                  span.label TDP
+                  span.value= chip.tdp
+              if chip.release
+                .cp-spec
+                  span.label 发布
+                  span.value= chip.release
+              if chip.score
+                .cp-score
+                  span 跑分
+                  strong= chip.score
+              if chip.desc
+                p.cp-chip-desc= chip.desc
+  else
+    .cp-doc
+      != page.content

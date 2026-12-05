@@ -1,0 +1,8 @@
+//- 我的装备（复用 solitude kit 页面组件，数据：source/_data/equipment.yml）
+.custom-page.equipment-page
+  .cp-header
+    h1= page.title || '我的装备'
+    if page.description
+      p= page.description
+
+  include ../../widgets/page/kit/content
