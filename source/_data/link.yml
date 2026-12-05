@@ -36,33 +36,18 @@
       descr: 产品设计师，独立开发者，设计和科技分享
       siteshot: https://p.adil.com.cn/uPic/hNbKXA.jpg
 
+
 - class_name: 友情链接
-  flink_style: telescopic
+  flink_style: anzhiyu
   hundredSuffix: ""
   link_list:
     - name: 星屹工作室
       link: https://www.ctnstudios.top/
       avatar: https://img.liuranblog.top/file/1796449300700_ctn_logo.png
       descr: 群「星」闪耀 始终如「屹」
-      siteshot: https://img.liuranblog.top/file/1796449300700_ctn_logo.png
-      color: vip
-      tag: 推荐
+      recommend: true
     - name: 苦力怕论坛
       link: https://www.klpbbs.com/
       avatar: https://img.liuranblog.top/file/1796450664300_klpbbs.png
       descr: 苦力怕论坛
-      siteshot: https://img.liuranblog.top/file/1796450664300_klpbbs.png
-      color: vip
-      tag: 论坛
-
-
-- class_name: 小伙伴
-  class_desc: 那些人，那些事
-  flink_style: anzhiyu
-  hundredSuffix: ""
-  link_list:
-    - name: 安知鱼
-      link: https://blog.anheyu.com/
-      avatar: https://npm.elemecdn.com/anzhiyu-blog-static@1.0.4/img/avatar.jpg
-      descr: 生活明朗，万物可爱
-      recommend: true
+      recommend: false
